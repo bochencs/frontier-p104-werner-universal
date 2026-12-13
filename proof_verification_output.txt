@@ -1,0 +1,3 @@
+v=2501/5000: large=8071091/1000000000; near=59/250000; far (AM-GM squared)=1455588513/48828125000
+v=501/1000: large=1579/8000000; near=3/25000; far (endpoint)=2423711/127500000
+PASS: both support-function certificates; second uses published w=0.687
